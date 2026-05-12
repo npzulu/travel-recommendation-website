@@ -20,6 +20,13 @@ function search() {
             <img src="images/beach2.jpg" width="300">
         `;
     }
+    else if (input.includes("country")) {
+        resultDiv.innerHTML = `
+            <h2>Country Recommendations</h2>
+            <img src="images/country1.jpg" width="300">
+            <img src="images/country2.jpg" width="300">
+        `;
+    }
 
     else {
         resultDiv.innerHTML = "<p>No results found</p>";
